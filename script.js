@@ -29,8 +29,6 @@ async function getdata() {
     weather_description.innerText = `Weather Description: ${result.current.condition.text} `;
     humidity.innerText = `Humidity: ${result.current.humidity}%`;
     windspeed.innerText = `Wind Speed: ${result.current.wind_kph} kph`;
-    console.log(result.location.country);
-    console.log(result);
   } catch (error) {
     console.error(error.message);
   }
